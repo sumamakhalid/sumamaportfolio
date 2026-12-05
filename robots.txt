@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sumama-portfolio-v2.pages.dev/sitemap.xml
+Sitemap: https://sumamaportfolio.pages.dev/sitemap.xml
